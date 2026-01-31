@@ -1,0 +1,57 @@
+body {
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+/* Timetable table */
+.timetable {
+  width: 80%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  background: cadetblue;
+}
+
+/* Table cells */
+.timetable th,
+.timetable td {
+  border: 1px solid #ddd;
+  padding: 15px;
+  font-weight: 600;
+}
+
+/* Header row */
+.timetable th {
+  background-color: aqua;
+  color: black;
+}
+
+/* Subject colors */
+.math {
+  background-color: #ffcccb;
+}
+
+.science {
+  background-color: #c1e1c1;
+}
+
+.english {
+  background-color: #d6c1ff;
+}
+
+.computer {
+  background-color: #ffe4b5;
+}
+
+.break {
+  background-color: #b0e0e6;
+  font-style: calc();
+}
+
+/* Hover effect */
+.timetable td:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  cursor: pointer;
+}
